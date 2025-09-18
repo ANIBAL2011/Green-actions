@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Registrar acción</h2>
+<form method="post" class="form">
+  <label>Acción
+    <select name="action_id">
+      {% for a in actions %}
+        <option value="{{ a.id }}" class="action-name">
+          {{ a.name }} (+{{ a.points }} pts)
+        </option>s
+      {% endfor %}
+    </select>
+  </label>
+  <label>Cantidad <input type="number" name="quantity" min="1" value="1"></label>
+  <button class="btn" type="submit">Guardar</button>
+</form>
+{% endblock %}

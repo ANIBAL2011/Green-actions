@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="bg-gradient-to-r from-slate-800 to-slate-900 rounded-lg p-8 mb-6">
+<div class="flex flex-col md:flex-row items-center gap-6">
+<div class="flex-1">
+<h1 class="text-3xl md:text-4xl font-extrabold">Registra pequeñas acciones. Gana puntos. Cuida el planeta.</h1>
+<p class="mt-3 text-slate-300">Reciclar, usar la bici o reducir plástico: todas las acciones cuentan. Únete a la comunidad y compite en el ranking.</p>
+<div class="mt-4 flex gap-3">
+<a href="{{ url_for('register') }}" class="px-4 py-2 bg-emerald-500 rounded font-semibold">Comenzar</a>
+<a href="{{ url_for('leaderboard') }}" class="px-4 py-2 border rounded text-slate-200">Ver ranking</a>
+</div>
+</div>
+<div class="w-48 h-48 bg-white/5 rounded-lg flex items-center justify-center">🌿</div>
+</div>
+</section>
+
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="p-4 bg-slate-800 rounded">Registro rápido</div>
+<div class="p-4 bg-slate-800 rounded">Insignias</div>
+<div class="p-4 bg-slate-800 rounded">Consejo diario</div>
+</div>
+{% endblock %}

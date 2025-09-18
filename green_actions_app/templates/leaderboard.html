@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Ranking</h2>
+<ol class="leaderboard">
+  {% for u in ranked %}
+    <li>
+      <span class="pos">{{ loop.index }}</span>
+      <span class="name">{{ u.username }}</span>
+      <span class="pts">{{ u.points }} pts</span>
+    </li>
+  {% else %}
+    <li>No hay usuarios aún.</li>
+  {% endfor %}
+</ol>
+{% endblock %}
